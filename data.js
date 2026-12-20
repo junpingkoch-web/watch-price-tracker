@@ -111,9 +111,19 @@
  * - FP Journe Chronometre Bleu CB: stored 63,640 CHF (~$77k), but 2026 auction
  *   results were $169-179k (Sotheby's Jul, Antiquorum May) and complete dealer
  *   asks $185-230k.
+ *
+ * Monthly review (2026-12-20): added "2026-12" point (or replaced in place if
+ * already present) for all 26 refs using public late-2026 secondary-market
+ * estimates (WatchCharts / Chrono24 / dealer & auction medians), converted
+ * from USD to CHF at ECB Dec 18, 2026 cross-rate ~0.8682 (up from Oct's
+ * 0.829; EUR=1.0704 USD, EUR=0.9293 CHF), rounded to nearest 5 CHF.
+ * Includes user-approved corrections for the 3 refs previously flagged:
+ * - Aquanaut 5167A-001 -> 62,510 CHF (~$72k market)
+ * - RM 65-01 titanium -> 273,480 CHF (~$315k titanium market)
+ * - F.P. Journe Chronometre Bleu -> 149,765 CHF (~$172.5k auction/dealer median)
  */
 window.WATCH_PRICE_DATA = {
-  "updatedAt": "2026-10-12",
+  "updatedAt": "2026-12-20",
   "sampleData": false,
   "currency": "CHF",
   "watches": [
@@ -142,7 +152,8 @@ window.WATCH_PRICE_DATA = {
         { "date": "2026-07", "price": 11150 },
         { "date": "2026-08", "price": 11350 },
         { "date": "2026-09", "price": 11990 },
-        { "date": "2026-10", "price": 13100 }
+        { "date": "2026-10", "price": 13100 },
+        { "date": "2026-12", "price": 12675 }
       ]
     },
     {
@@ -170,7 +181,8 @@ window.WATCH_PRICE_DATA = {
         { "date": "2026-07", "price": 27300 },
         { "date": "2026-08", "price": 29360 },
         { "date": "2026-09", "price": 31590 },
-        { "date": "2026-10", "price": 26745 }
+        { "date": "2026-10", "price": 26745 },
+        { "date": "2026-12", "price": 27780 }
       ]
     },
     {
@@ -198,7 +210,8 @@ window.WATCH_PRICE_DATA = {
         { "date": "2026-07", "price": 18350 },
         { "date": "2026-08", "price": 18250 },
         { "date": "2026-09", "price": 17820 },
-        { "date": "2026-10", "price": 18195 }
+        { "date": "2026-10", "price": 18195 },
+        { "date": "2026-12", "price": 20620 }
       ]
     },
     {
@@ -226,7 +239,8 @@ window.WATCH_PRICE_DATA = {
         { "date": "2026-07", "price": 4600 },
         { "date": "2026-08", "price": 4620 },
         { "date": "2026-09", "price": 4553 },
-        { "date": "2026-10", "price": 4765 }
+        { "date": "2026-10", "price": 4765 },
+        { "date": "2026-12", "price": 4645 }
       ]
     },
     {
@@ -254,7 +268,8 @@ window.WATCH_PRICE_DATA = {
         { "date": "2026-07", "price": 32200 },
         { "date": "2026-08", "price": 32450 },
         { "date": "2026-09", "price": 33128 },
-        { "date": "2026-10", "price": 34890 }
+        { "date": "2026-10", "price": 34890 },
+        { "date": "2026-12", "price": 39070 }
       ]
     },
     {
@@ -282,7 +297,8 @@ window.WATCH_PRICE_DATA = {
         { "date": "2026-07", "price": 91300 },
         { "date": "2026-08", "price": 93300 },
         { "date": "2026-09", "price": 96695 },
-        { "date": "2026-10", "price": 103450 }
+        { "date": "2026-10", "price": 103450 },
+        { "date": "2026-12", "price": 91160 }
       ]
     },
     {
@@ -310,7 +326,8 @@ window.WATCH_PRICE_DATA = {
         { "date": "2026-07", "price": 5500 },
         { "date": "2026-08", "price": 5550 },
         { "date": "2026-09", "price": 5484 },
-        { "date": "2026-10", "price": 5830 }
+        { "date": "2026-10", "price": 5830 },
+        { "date": "2026-12", "price": 6075 }
       ]
     },
     {
@@ -338,7 +355,8 @@ window.WATCH_PRICE_DATA = {
         { "date": "2026-07", "price": 11700 },
         { "date": "2026-08", "price": 11800 },
         { "date": "2026-09", "price": 11574 },
-        { "date": "2026-10", "price": 12030 }
+        { "date": "2026-10", "price": 12030 },
+        { "date": "2026-12", "price": 12850 }
       ]
     },
     {
@@ -366,7 +384,8 @@ window.WATCH_PRICE_DATA = {
         { "date": "2026-07", "price": 8850 },
         { "date": "2026-08", "price": 8900 },
         { "date": "2026-09", "price": 8971 },
-        { "date": "2026-10", "price": 9090 }
+        { "date": "2026-10", "price": 9090 },
+        { "date": "2026-12", "price": 9985 }
       ]
     },
     {
@@ -394,7 +413,8 @@ window.WATCH_PRICE_DATA = {
         { "date": "2026-07", "price": 9700 },
         { "date": "2026-08", "price": 9700 },
         { "date": "2026-09", "price": 9617 },
-        { "date": "2026-10", "price": 9765 }
+        { "date": "2026-10", "price": 9765 },
+        { "date": "2026-12", "price": 10330 }
       ]
     },
     {
@@ -422,7 +442,8 @@ window.WATCH_PRICE_DATA = {
         { "date": "2026-07", "price": 11150 },
         { "date": "2026-08", "price": 11200 },
         { "date": "2026-09", "price": 11258 },
-        { "date": "2026-10", "price": 11575 }
+        { "date": "2026-10", "price": 11575 },
+        { "date": "2026-12", "price": 11895 }
       ]
     },
     {
@@ -450,7 +471,8 @@ window.WATCH_PRICE_DATA = {
         { "date": "2026-07", "price": 19050 },
         { "date": "2026-08", "price": 19100 },
         { "date": "2026-09", "price": 19122 },
-        { "date": "2026-10", "price": 19910 }
+        { "date": "2026-10", "price": 19910 },
+        { "date": "2026-12", "price": 20400 }
       ]
     },
     {
@@ -478,7 +500,8 @@ window.WATCH_PRICE_DATA = {
         { "date": "2026-07", "price": 4550 },
         { "date": "2026-08", "price": 4570 },
         { "date": "2026-09", "price": 3726 },
-        { "date": "2026-10", "price": 3650 }
+        { "date": "2026-10", "price": 3650 },
+        { "date": "2026-12", "price": 3775 }
       ]
     },
     {
@@ -506,7 +529,8 @@ window.WATCH_PRICE_DATA = {
         { "date": "2026-07", "price": 36350 },
         { "date": "2026-08", "price": 36500 },
         { "date": "2026-09", "price": 29870 },
-        { "date": "2026-10", "price": 30220 }
+        { "date": "2026-10", "price": 30220 },
+        { "date": "2026-12", "price": 33860 }
       ]
     },
     {
@@ -534,7 +558,8 @@ window.WATCH_PRICE_DATA = {
         { "date": "2026-07", "price": 38700 },
         { "date": "2026-08", "price": 39000 },
         { "date": "2026-09", "price": 42930 },
-        { "date": "2026-10", "price": 49370 }
+        { "date": "2026-10", "price": 49370 },
+        { "date": "2026-12", "price": 62510 }
       ]
     },
     {
@@ -562,7 +587,8 @@ window.WATCH_PRICE_DATA = {
         { "date": "2026-07", "price": 3500 },
         { "date": "2026-08", "price": 3510 },
         { "date": "2026-09", "price": 2673 },
-        { "date": "2026-10", "price": 3735 }
+        { "date": "2026-10", "price": 3735 },
+        { "date": "2026-12", "price": 3995 }
       ]
     },
     {
@@ -590,7 +616,8 @@ window.WATCH_PRICE_DATA = {
         { "date": "2026-07", "price": 22480 },
         { "date": "2026-08", "price": 22500 },
         { "date": "2026-09", "price": 22674 },
-        { "date": "2026-10", "price": 23485 }
+        { "date": "2026-10", "price": 23485 },
+        { "date": "2026-12", "price": 23010 }
       ]
     },
     {
@@ -618,7 +645,8 @@ window.WATCH_PRICE_DATA = {
         { "date": "2026-07", "price": 24800 },
         { "date": "2026-08", "price": 25100 },
         { "date": "2026-09", "price": 26528 },
-        { "date": "2026-10", "price": 29330 }
+        { "date": "2026-10", "price": 29330 },
+        { "date": "2026-12", "price": 30645 }
       ]
     },
     {
@@ -646,7 +674,8 @@ window.WATCH_PRICE_DATA = {
         { "date": "2026-07", "price": 276300 },
         { "date": "2026-08", "price": 276500 },
         { "date": "2026-09", "price": 278178 },
-        { "date": "2026-10", "price": 278178 }
+        { "date": "2026-10", "price": 278178 },
+        { "date": "2026-12", "price": 273480 }
       ]
     },
     {
@@ -674,7 +703,8 @@ window.WATCH_PRICE_DATA = {
         { "date": "2026-07", "price": 66800 },
         { "date": "2026-08", "price": 66900 },
         { "date": "2026-09", "price": 66825 },
-        { "date": "2026-10", "price": 63640 }
+        { "date": "2026-10", "price": 63640 },
+        { "date": "2026-12", "price": 149765 }
       ]
     },
     {
@@ -702,7 +732,8 @@ window.WATCH_PRICE_DATA = {
         { "date": "2026-07", "price": 2350 },
         { "date": "2026-08", "price": 2360 },
         { "date": "2026-09", "price": 2377 },
-        { "date": "2026-10", "price": 2520 }
+        { "date": "2026-10", "price": 2520 },
+        { "date": "2026-12", "price": 2455 }
       ]
     },
     {
@@ -730,7 +761,8 @@ window.WATCH_PRICE_DATA = {
         { "date": "2026-07", "price": 4985 },
         { "date": "2026-08", "price": 4990 },
         { "date": "2026-09", "price": 4982 },
-        { "date": "2026-10", "price": 5290 }
+        { "date": "2026-10", "price": 5290 },
+        { "date": "2026-12", "price": 4990 }
       ]
     },
     {
@@ -758,7 +790,8 @@ window.WATCH_PRICE_DATA = {
         { "date": "2026-07", "price": 4995 },
         { "date": "2026-08", "price": 5000 },
         { "date": "2026-09", "price": 5468 },
-        { "date": "2026-10", "price": 5415 }
+        { "date": "2026-10", "price": 5415 },
+        { "date": "2026-12", "price": 5815 }
       ]
     },
     {
@@ -786,7 +819,8 @@ window.WATCH_PRICE_DATA = {
         { "date": "2026-07", "price": 3875 },
         { "date": "2026-08", "price": 3880 },
         { "date": "2026-09", "price": 4410 },
-        { "date": "2026-10", "price": 3970 }
+        { "date": "2026-10", "price": 3970 },
+        { "date": "2026-12", "price": 4255 }
       ]
     },
     {
@@ -814,7 +848,8 @@ window.WATCH_PRICE_DATA = {
         { "date": "2026-07", "price": 4695 },
         { "date": "2026-08", "price": 4700 },
         { "date": "2026-09", "price": 5049 },
-        { "date": "2026-10", "price": 5805 }
+        { "date": "2026-10", "price": 5805 },
+        { "date": "2026-12", "price": 6075 }
       ]
     },
     {
@@ -842,7 +877,8 @@ window.WATCH_PRICE_DATA = {
         { "date": "2026-07", "price": 4040 },
         { "date": "2026-08", "price": 4050 },
         { "date": "2026-09", "price": 3726 },
-        { "date": "2026-10", "price": 3930 }
+        { "date": "2026-10", "price": 3930 },
+        { "date": "2026-12", "price": 3820 }
       ]
     }
   ]
